@@ -1,6 +1,6 @@
 Avant d'intervenir directement sur le projet, la premiére étape consiste à étudier l'architecture globale de l'application, y compris les technologies utilisées, la structure du code et les bundles utilisés.
 
-# Les technologies utilisées : 
+**# Les technologies utilisées**
 
 ## Symfony 6.2 
 
