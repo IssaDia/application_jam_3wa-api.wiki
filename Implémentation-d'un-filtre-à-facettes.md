@@ -1,1 +1,0 @@
-Implémentation d'un filtre à facettes
